@@ -1,7 +1,7 @@
-Products on the website: 993
-Products written to the file: 989
-  in stock: 989, out of stock: 0
-  with a category: 989
+Products on the website: 992
+Products written to the file: 988
+  in stock: 988, out of stock: 0
+  with a category: 988
   description missing on the site (title used instead): 7
 Left out:
   4: no photo

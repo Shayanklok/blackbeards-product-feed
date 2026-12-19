@@ -1,8 +1,8 @@
-Products on the website: 1009
-Products written to the file: 1005
-  in stock: 1005, out of stock: 0
-  with a category: 1005
-  description missing on the site (title used instead): 13
+Products on the website: 1005
+Products written to the file: 1001
+  in stock: 1001, out of stock: 0
+  with a category: 1001
+  description missing on the site (title used instead): 11
 Left out:
   4: no photo
 No maker in the name, brand set to the store (1):

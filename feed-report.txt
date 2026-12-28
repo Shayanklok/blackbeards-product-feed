@@ -1,7 +1,7 @@
-Products on the website: 1008
-Products written to the file: 1003
-  in stock: 1003, out of stock: 0
-  with a category: 1003
+Products on the website: 1009
+Products written to the file: 1004
+  in stock: 1004, out of stock: 0
+  with a category: 1004
   description missing on the site (title used instead): 11
 Left out:
   5: no photo

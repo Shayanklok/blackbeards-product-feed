@@ -1,9 +1,9 @@
-Products on the website: 1009
-Products written to the file: 1004
-  in stock: 1004, out of stock: 0
-  with a category: 1004
+Products on the website: 1014
+Products written to the file: 1008
+  in stock: 1008, out of stock: 0
+  with a category: 1008
   description missing on the site (title used instead): 11
 Left out:
-  5: no photo
+  6: no photo
 No maker in the name, brand set to the store (1):
   Duvel – Gift Pack (4PK+)
